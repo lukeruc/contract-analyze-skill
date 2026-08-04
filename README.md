@@ -1,3 +1,10 @@
+> **⚠️ ARCHIVED — 此仓库已停止维护，仅作历史归档保留。**
+>
+> 当前主项目已迁移至 **[lukeruc/contract-review](https://github.com/lukeruc/contract-review)**（v3 整体重构版）。
+> 这里不再接收 issue / PR / 更新。如需使用，请前往新仓库。
+
+---
+
 # Contract Analyze Skill
 
 A [Claude Code](https://claude.ai/code) skill for comprehensive AI-powered analysis of legal contracts using a project-manager pattern with specialized sub-agents.
